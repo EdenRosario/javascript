@@ -1,0 +1,176 @@
+@charset "UTF-8";
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --azul-claro: #C1E8FF;
+    --azul-escuro: #052659;
+    --azul-marinho: #021024;
+    --azul-pastel: #7DA0CA;
+    --azul-piscina: #5483B3;
+    --branco: #ffffff;
+    --cinza: #e0e0e0;
+}
+
+body {
+    background: linear-gradient(135deg, var(--azul-marinho), var(--azul-escuro));
+    font-family: Arial, Helvetica, sans-serif;
+    height: 100vh;
+}
+
+/* Container principal */
+#Container {
+    border-radius: 20px;
+    box-shadow: 0px 15px 40px rgba(0, 0, 0, 0.35);
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 380px;
+    padding: 40px 30px;
+    background: rgba(5, 41, 95, 0.95);
+    backdrop-filter: blur(10px);
+    color: var(--branco);
+    text-align: center;
+}
+
+/* Título */
+h2 {
+    font-size: 1.6em;
+    margin-bottom: 10px;
+}
+
+/* Icone carrinho */
+.Carrinho_de_Compras {
+    width: 70px;
+    margin: 15px auto 25px auto;
+    display: block;
+}
+
+/* Área login */
+#Area_de_Login {
+    width: 100%;
+}
+
+/* Inputs */
+
+
+/* efeito focus */
+input[type="text"]:focus,
+input[type="password"]:focus {
+
+    background-color: var(--branco);
+    box-shadow: 0 0 8px var(--azul-piscina);
+
+}
+
+input[type="text"],
+input[type="password"] {
+
+    width: 260px;
+    height: 45px;
+
+    border: none;
+    outline: none;
+
+    padding: 10px;
+
+    border-top-right-radius: 12px;
+    border-bottom-right-radius: 12px;
+
+    font-size: 15px;
+
+    background-color: var(--cinza);
+
+}
+
+/* icones */
+.Background_dos_icones {
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background-color: var(--azul-piscina);
+
+    height: 45px;
+    width: 45px;
+
+    border-top-left-radius: 12px;
+    border-bottom-left-radius: 12px;
+
+}
+
+/* botão login */
+#BntLogin {
+
+    margin-top: 15px;
+
+    width: 100%;
+    height: 45px;
+
+    border: none;
+    border-radius: 12px;
+
+    font-size: 16px;
+    font-weight: bold;
+
+    background: linear-gradient(135deg, var(--azul-piscina), var(--azul-claro));
+
+    color: var(--azul-marinho);
+
+    cursor: pointer;
+
+    transition: 0.3s;
+
+}
+
+/* hover botão */
+#BntLogin:hover {
+
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+
+}
+
+/* link */
+.link {
+
+    display: inline-block;
+    margin-top: 15px;
+
+    color: var(--azul-claro);
+
+    text-decoration: none;
+
+    font-size: 14px;
+
+}
+
+.link:hover {
+
+    text-decoration: underline;
+    color: white;
+
+}
+
+/* icones img */
+.icones {
+
+    width: 20px;
+
+}
+
+.Alinhar_Inputs{
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    margin-bottom: 15px;
+
+}

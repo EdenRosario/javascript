@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <input type="number" id="txtv">
+    <input value="verificar" type="button" onclick="calcular()">
+    <div id="resp">
+
+    </div>
+    <script>
+       function calcular(){
+        
+            var tx1 = document.querySelector('input#txtv')
+            var vel = Number(tx1.value)
+            var res = document.querySelector('div#resp')
+            if(vel > 60){
+            res.innerHTML = "Voce ultrapassou o limete de velocidade e será multado(a)"
+        }
+        }
+        
+        
+    </script>
+</body>
+</html>

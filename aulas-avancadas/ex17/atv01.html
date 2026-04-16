@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>contador</title>
+    <link rel="stylesheet" href="estilo.css">
+
+
+</head>
+
+<body>
+
+    <script src="logica.js"></script>
+    <header>
+        <h1>contador</h1>
+    </header>
+    <section>
+        <div>
+            <p>
+                <label for="ini">Inicio:</label>
+                <input type="number" value="Inicio" id="ini">
+            </p>
+            <p>
+                <label for="fim"> Fim:</label>
+                <input type="number" value="inicio" id="fim">
+
+            </p>
+            <p>
+                <label for="pas">Passo:</label>
+                <input type="number" id="pas" value="passo">
+            </p>
+            <p>
+                <input type="button" id="contar" value="Iniciar" onclick="carregar()">  <button id="limp" onclick="limpar()">Limpar</button>
+            </p>
+        </div>
+        <div id="res">
+
+        </div>
+    </section>
+    <footer>
+        <p> &copy;Curso em video</p>
+    </footer>
+</body>
+
+</html>

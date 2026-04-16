@@ -1,0 +1,98 @@
+.cursoc1 {
+    background-color: rgb(163, 162, 162);
+    color: black;
+    text-align: center;
+    width: 300px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: 600;
+
+}
+.curso{
+    text-align: center;
+}
+
+div#c1 {
+    border: solid black;
+    border-radius: 10px;
+    padding: 10px;
+    margin-bottom: 10px;
+}
+
+div#c2 {
+    border: solid black;
+    border-radius: 10px;
+    padding: 10px;
+    margin-bottom: 10px;
+}
+
+div#c3 {
+    border: solid black;
+    border-radius: 10px;
+    padding: 10px;
+    margin-bottom: 10px;
+}
+
+div#c4 {
+    border: solid black;
+    border-radius: 10px;
+    padding: 10px;
+    margin-bottom: 10px;
+}
+
+div#c5 {
+    border: solid black;
+    border-radius: 10px;
+    padding: 10px;
+    margin-bottom: 5px;
+}
+
+.cursoc2 {
+    background-color: rgb(22, 22, 22);
+    color: rgb(224, 208, 208);
+    text-align: center;
+    width: 300px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: 600;
+}
+
+
+
+div#c6 {
+    border: solid rgb(163, 162, 162);
+    border-radius: 10px;
+    padding: 10px;
+    margin-bottom: 5px;
+}
+
+div#c7 {
+    border: solid rgb(163, 162, 162);
+    border-radius: 10px;
+    padding: 10px;
+    margin-bottom: 5px;
+}
+
+div#c8 {
+    border: solid rgb(163, 162, 162);
+    border-radius: 10px;
+    padding: 10px;
+    margin-bottom: 5px;
+}
+
+div#c9 {
+    border: solid rgb(163, 162, 162);
+    border-radius: 10px;
+    padding: 10px;
+    margin-bottom: 5px;
+}
+
+div#c10 {
+    border: solid rgb(163, 162, 162);
+    border-radius: 10px;
+    padding: 10px;
+    margin-bottom: 5px;
+}
+.destaque{
+    background-color: rgb(83, 15, 83);
+    color: rgb(255, 255, 255);
+    border: solid rgb(255, 238, 0);
+}

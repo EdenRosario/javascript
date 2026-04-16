@@ -1,0 +1,42 @@
+*{
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0px;
+    padding: 0px;
+}
+#foto{
+    width: 100px;
+    height: 100px;
+    background-color: rgba(255, 255, 255, 0.027);
+}
+#conteudo > h2{
+    margin-bottom: 20px;
+}
+#conteudo{
+    
+    color: white;
+    background-color: rgb(107, 76, 138);
+    margin-top: 20px;
+    padding: 20px;
+    text-align: center;
+    width: 600px;
+    margin-left: 300px;
+    margin-top: 100px;
+    margin-bottom: 20px;
+    height: 150px;
+    border-radius: 20px;
+    box-shadow: 7px 3px 5px rgba(0, 0, 0, 0.308);
+
+}
+#msg{
+    text-align: center;
+    margin-top: 10px;
+}
+#res{
+    border-radius: 20px;
+    color: rgb(0, 0, 0);
+    margin-top: 20px;
+   
+}
+.nav{
+    text-align: center;
+}

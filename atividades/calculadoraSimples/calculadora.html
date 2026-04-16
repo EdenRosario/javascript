@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Calculadora Simples</title>
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+  <div class="calculator">
+    <h1>Calculadora</h1>
+    
+    <!-- Display da calculadora -->
+    <input type="text" id="display" class="display" disabled />
+
+    <!-- Botões da calculadora -->
+    <div class="buttons">
+      <button class="btn" onclick=" bnt(7)">7</button>
+      <button class="btn" onclick=" bnt(8)">8</button>
+      <button class="btn" onclick=" bnt(9)">9</button>
+      <button class="btn" onclick=" click_operador('/')">/</button>
+
+      <button class="btn" onclick=" bnt(4)">4</button>
+      <button class="btn" onclick=" bnt(5)">5</button>
+      <button class="btn" onclick=" bnt(6)">6</button>
+      <button class="btn"  onclick=" click_operador('*')">*</button>
+
+      <button class="btn"  onclick=" bnt(1)">1</button>
+      <button class="btn"  onclick=" bnt(2)">2</button>
+      <button class="btn"  onclick=" bnt(3)">3</button>
+      <button class="btn"  onclick=" click_operador('-')">-</button>
+      <button class="bnt" onclick="limpar_display()">C</button>
+      <button class="btn"  onclick=" bnt(0)">0</button>
+      <button class="btn"  onclick=" resultado_do_calculo()">=</button>
+      <button class="btn"  onclick=" click_operador('+')">+</button>
+    </div>
+  </div>
+
+  <script src="logica.js"></script>
+</body>
+</html>

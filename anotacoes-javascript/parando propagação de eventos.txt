@@ -1,0 +1,20 @@
+Parando a propagação de um evento caso necessario:
+se vc tem uma tag <main> que envelopa 5 <div>, quando vc adiciona um evento a esse tag <main> as outras tag filhas <div> recebem esse evento também, mas voce só quer esse evento na tag <main>.
+
+Usaremos o stopPropagation()
+
+ex:
+
+caixa1.addEventListener("click",(evt)=>{
+    console.log("clicou")
+})
+
+adicionei um evento de click na caixa 1
+
+todos_elementos.map((ele)=>{
+    ele.addEventListener("click", (evt)=>{
+        evt.stopPropagation()
+    })
+})
+
+aqui atraves do map eu percorro esses elementos que estão com este evento e passo eles para chamar no  evt.stopPropagation()

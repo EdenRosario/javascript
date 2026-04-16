@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Notas</title>
+
+</head>
+<body>
+    <input type="number" id="nota1" value="NOTA1" step="any" >
+    <input type="number" id="nota2" value="NOTA2" step="any">
+    <input type="button" id="somar" value="CALCULAR" onclick="calc()">
+    <div id="res">
+        
+    </div>
+
+    <script>
+
+            
+            function calc(){
+            var media = Number(5)
+            var res = document.querySelector('div#res')    
+            var t1 = document.querySelector('input#nota1')
+            var t2 = document.querySelector('input#nota2')
+            var n1 = Number(t1.value) 
+            var n2 = Number(t2.value)
+            var mediaA = (n2 + n1) / 2
+            if(mediaA >= media){
+                res.innerHTML = `Parabéns voce passou de ano a sua media foi de ${mediaA}`
+            }else{
+                res.innerHTML = `Infelizmente voce não passou de ano a sua media foi ${mediaA.toFixed(1)} `
+            }
+           }
+                  
+    </script>
+</body> 
+</html>

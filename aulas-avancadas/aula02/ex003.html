@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>primeiro Script</title>
+    <style>
+        h1{
+            color: azure;
+            font-size: 100px ;
+
+        }
+        body{
+            background-color: rgba(71, 88, 88, 0.404);
+            
+        }
+        div{
+          background-color: black;
+          color: aliceblue;
+        }
+    </style>
+</head>
+<body>
+ <h1>
+    Olá, Mundo!
+ </h1>  
+  <P>
+    Me livrei da maldição
+  </P> 
+  <h1 id="container"></h1>
+  <div>
+    <script>
+      var S = Number(prompt("Qual o seu salario?"))
+      document.writeln(`O seu salorio em reais${S.toLocaleString('pt-BR', {style: 'currency', currency: 'BRL'})} <br>`)
+      document.writeln(`O seu salario em Dolar é ${S.toLocaleString('pt-BR', {style: 'currency', currency: 'USD'})} <br>`)
+      document.writeln(`O seu salario em euros ${S.toLocaleString('pt-Br', {style: 'currency', currency: 'EUR'})} <br>`)  
+      //conversão de salarios
+      var nome = prompt("digite seu nome:")
+      document.writeln(`O seu nome tem ${nome.length} letras <br>`)
+      document.writeln(`O seu nome em maisculo ${nome.toUpperCase()}<br>`)
+      document.writeln(`O seu nome em minusculo ${nome.toLowerCase()}`)
+      //conversão de strings
+   
+    </script>
+  </div>
+</body>
+</html>

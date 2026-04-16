@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="PT-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tela de login</title>
+    <link rel="stylesheet" href="estilos/style.css">
+</head>
+
+<body>
+    <div id="Container">
+        <h2>
+            Controle de devedores<br>
+        </h2>
+        <img class="Carrinho_de_Compras" src="./img/carrinho.png" alt="Foto do carrinho de compras">
+        <div id="Area_de_Login">
+
+            <form action="">
+
+    <div class="Alinhar_Inputs">
+        <label for="Username" class="Background_dos_icones" id="Label_ID">
+            <img src="img/icon_usuario.svg" alt="" class="icones">
+        </label>
+
+        <input type="text" id="Username" name="Username" required placeholder="min-8, max-10">
+    </div>
+
+    <div class="Alinhar_Inputs">
+        <label for="Password" class="Background_dos_icones" id="Label_ID02">
+            <img src="img/icon_senha.svg" alt="" class="icones" id="Icon_Senha">
+        </label>
+
+        <input type="password" id="Password" name="Password" required placeholder="min-6, max-8">
+    </div>
+
+</form>
+
+            <button id="BntLogin" class="BntLogin">login</button>
+
+            <br>
+            <br>
+            <a href="./paginas/criar_acesso.html" target="_blank" class="link">Criar acesso/esquceu a senha? </a>
+        </div>
+    </div>
+    <script>
+
+        const BntLogin = document.querySelector("#BntLogin")
+
+        const ValidarAcesso = () => {
+            const Username = document.querySelector("#Username").value
+            const Password = document.querySelector("#Password").value
+
+            const Usuarios = JSON.parse(localStorage.getItem("usuarios")) || []
+
+            const UsuarioEncotrado = Usuarios.find(obj => obj.Senha === Password && obj.Usuario === Username)
+
+            if(UsuarioEncotrado){
+                console.log("Logado")
+                window.location.href = "./paginas/area_de_administração.html"
+            }else{
+                window.alert("Usuario ou senha invalido!")
+            }
+        }
+
+        
+        BntLogin.addEventListener("click", () => {
+           ValidarAcesso()
+        })
+        
+    </script>
+</body>
+
+</html>

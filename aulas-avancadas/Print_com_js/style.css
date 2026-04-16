@@ -1,0 +1,35 @@
+*{
+    border: none;
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+}
+button{
+    background-color: #eee;
+    padding: 10px 50px;
+    cursor: pointer;
+    border-radius: 10px;
+}
+button:hover{
+    outline: 3px solid black;
+}
+table{
+    width: 300px;
+    font: 17px Calibri;
+}
+table,th,td{
+    border: solid 1px #ddd;
+    border-collapse: collapse;
+    padding: 2px 3px;
+    text-align: center;
+}
+.Printer_Table{
+        width:100%;
+        font-size:25px;
+        font-family:Calibri, sans-serif;
+
+        border:solid 2px #888;
+        border-collapse: collapse;
+        padding:4px 8px;
+        text-align:center;     
+}

@@ -1,0 +1,13 @@
+#Caixa{
+    margin: auto;
+    border-radius: 10px;
+    border: 5px solid ;
+    border-color: blue;
+    background-color: rgb(209, 197, 182);
+    width: 600px;
+    height: 400px;
+}
+p{
+   text-align: center;     
+    color: black;
+}

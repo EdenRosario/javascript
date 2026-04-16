@@ -1,0 +1,16 @@
+Removendo elementos do DOM:
+
+método:  newElemento.remove(elemento a ser removido)
+
+ex:
+
+const bnt_lixeira = document.createElement("img")
+    bnt_lixeira.setAttribute("src" , "icon/lixeira-de-reciclagem.png")
+    bnt_lixeira.setAttribute("class", "btn_lixeira")
+    newElemento.appendChild(bnt_lixeira)
+
+    bnt_lixeira.addEventListener("click", (evt)=>{
+        newElemento.remove(evt.target)
+    }) 
+
+Neste exemplo criei uma imagen e adicionei um listening de click para remover elementos que estão anexados como parentnode delas.

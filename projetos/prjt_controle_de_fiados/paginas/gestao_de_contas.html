@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gestao de contas</title>
+    <link rel="stylesheet" href="../estilos/gestaodecontas.css">
+     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+    <main class="Container">
+        <button class="Limpar" id="BtnLimpar"><img src="../img/icon_limpar.svg" alt=""></button> 
+        <h1>Gestão de contas</h1>
+          
+        <section class="SecaodeContas">
+            <p class="Areadepesquisa">
+                <input type="search" placeholder="Consultar clientes por CPF..." id="Cliente">
+                <button id="BntPesquisar"><i class="fas fa-search"></i></button>
+            </p>
+
+            <p>
+                <label for="INome">Nome</label>
+                <input type="text" id="INome">
+            </p><br>
+
+            <p>
+                <label for="ITelefone">Telefone</label>
+                <input type="text" id="ITelefone">
+            </p><br>
+
+            <p>
+                <label for="IEmail">Email</label>
+                <input type="text" id="IEmail">
+            </p><br>
+
+            <p>
+                <label for="ICPF">CPF</label>
+                <input type="text" id="ICPF">
+            </p>
+
+            <button id="BtnSalvarAlteracoes">Alterar e Salvar</button>
+        </section>
+    </main>
+    <script src="../scripts/GestaodeContas.js"></script>
+</body>
+</html>

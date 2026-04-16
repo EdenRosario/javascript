@@ -1,0 +1,37 @@
+*{
+    font-family: Arial, Helvetica, sans-serif ;
+    font-size: medium;
+    font-weight: 600;
+    font-style: normal;
+    font-size: 12pt;
+}
+body{
+    background-color: #e9e2db;;
+}
+#log{
+    background-color:#422309;
+    height: 400px;
+    width: 700px;
+    margin: 15px;
+    padding: 10px;
+    margin: auto;
+    border: 2px rgba(0, 0, 0, 0.452) solid ;
+    border-radius: 15px;
+    box-shadow: 2px 3px 5px #4223098a;
+}
+#res{
+    color: white;
+}
+#flista{
+    width: 150px;
+}
+.caixa1{
+    color: aliceblue;
+    text-align: justify;
+    text-align: center;
+}
+.but{
+    border-radius: 100px;
+    padding: 5px;
+
+}

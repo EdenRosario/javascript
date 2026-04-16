@@ -1,0 +1,37 @@
+Adicionado eventos direto no javascript:
+
+Com o uso do addEventListener() é possivel adicionar um evento diretamente do javascript.
+veja o exemplo abaixo:
+
+
+let c1 = document.querySelector("#c1")
+
+const = evento=()=>{
+
+c1.addEventListener("click", ()=>{
+
+    window.alert("ERRO!!")
+
+ })
+})
+}
+
+obs: que dentro do add é possivel é adicionar uma arrow function e trabalhar da forma que vc desejar
+
+veja outro exemplo onde vamos adicionar um evento de click, mas tambem vamos adicionar uma class CSS de destaque para o elemento clicado
+
+ex 2:
+
+const cursos = [...document.getElementsByTagName('div')]
+
+ cursos.map((elementos_cursos)=>{
+   elementos_cursos.addEventListener("click",(evt)=>{
+        const evento = evt.target
+         evento.classList.add("destaque")  
+         console.log(`${elementos_cursos.innerHTML} foi clicado`) 
+     })
+ })
+
+obs: o evt é passado como argumento e pega o elemento que foi clicado junto do target
+
+para adicionar uma classe use o classList.add("dnome_da_classe")

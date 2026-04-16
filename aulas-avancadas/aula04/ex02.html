@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Somador</title>
+</head>
+<body>
+    <h1>
+
+    </h1>
+    <input type="number" id="p1">
+    <input type="number" id="p2">
+    <input type="button" value="Somar" onclick="somar()">
+
+    <div id="res">
+    
+    </div>
+    <script>
+      function somar(){
+        var res = document.querySelector('div#res')
+        var t1 = document.querySelector('input#p1')
+        var t2 = document.querySelector('input#p2')
+        var N1 = Number(t1.value)
+        var N2 = Number(t2.value)
+        var S = N1+N2
+        res.innerHTML =`A soma de ${N1} e ${N2} é =${S}`
+      }
+    </script>    
+</body>
+</html>

@@ -1,0 +1,324 @@
+@charset "UTF-8";
+
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", Arial, Helvetica, sans-serif;
+}
+
+/* VARIÁVEIS */
+:root {
+    --verde-claro: #e9e9e9;
+    --azul-claro: #0d6efd;
+    --azul-medio: #022842;
+    --azul-black: #02131f;
+    --azul-hover: #0b5ed7;
+    --branco: #ffffff;
+    --cinza: #f4f7fb;
+}
+
+/* FUNDO */
+body {
+    background: linear-gradient(135deg, var(--azul-black), var(--azul-medio));
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* CONTAINER */
+.Container {
+    background: rgba(255,255,255,0.03);
+    backdrop-filter: blur(10px);
+    padding: 30px;
+    border-radius: 15px;
+    width: 500px;
+
+    box-shadow:
+    0 10px 30px rgba(0,0,0,0.4),
+    inset 0 0 0 1px rgba(255,255,255,0.05);
+
+    position: relative;
+}
+
+/* TITULO */
+h1 {
+    color: white;
+    text-align: center;
+    margin-bottom: 25px;
+    font-weight: 600;
+    letter-spacing: 1px;
+}
+
+/* BOTÃO LIMPAR */
+.Limpar {
+    position: absolute;
+    right: 20px;
+    top: 20px;
+
+    background: rgba(255,255,255,0.08);
+    border: none;
+    width: 38px;
+    height: 38px;
+    border-radius: 8px;
+
+    cursor: pointer;
+
+    transition: 0.25s;
+}
+
+.Limpar:hover {
+    background: rgba(255,255,255,0.18);
+    transform: scale(1.05);
+}
+
+/* SEÇÃO */
+.SecaodeContas {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+/* ÁREA PESQUISA */
+.Areadepesquisa {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 15px;
+}
+
+.Areadepesquisa input {
+
+    width: 100%;
+    height: 40px;
+
+    border-radius: 8px 0 0 8px;
+    border: none;
+
+    padding-left: 12px;
+    font-size: 14px;
+
+    outline: none;
+}
+
+#BntPesquisar {
+
+    width: 45px;
+    border: none;
+    border-radius: 0 8px 8px 0;
+
+    background: linear-gradient(90deg, var(--azul-claro), #00c6ff);
+
+    color: white;
+    cursor: pointer;
+
+    transition: 0.2s;
+}
+
+#BntPesquisar:hover {
+    background: linear-gradient(90deg, var(--azul-hover), #009ac7);
+}
+
+/* GRUPO LABEL + INPUT */
+.SecaodeContas p {
+
+    display: flex;
+    flex-direction: column;
+
+}
+
+/* LABEL */
+label {
+
+    color: white;
+    font-size: 14px;
+    margin-bottom: 5px;
+
+}
+
+/* INPUT */
+input[type="text"] {
+
+    height: 40px;
+    border-radius: 8px;
+    border: none;
+
+    padding-left: 12px;
+
+    outline: none;
+
+    transition: 0.2s;
+
+}
+
+/* EFEITO FOCO */
+input:focus {
+
+    box-shadow:
+    0 0 0 2px var(--azul-claro),
+    0 0 15px rgba(13,110,253,0.3);
+
+}
+
+/* BOTÃO SALVAR */
+#BtnSalvarAlteracoes {
+
+    margin-top: 10px;
+
+    height: 42px;
+
+    border: none;
+    border-radius: 10px;
+
+    background: linear-gradient(90deg, var(--azul-claro), #00c6ff);
+
+    color: white;
+    font-size: 15px;
+    font-weight: 600;
+
+    cursor: pointer;
+
+    transition: 0.25s;
+
+    box-shadow: 0 5px 20px rgba(0,0,0,0.3);
+}
+
+#BtnSalvarAlteracoes:hover {
+
+    transform: translateY(-2px);
+
+    background: linear-gradient(90deg, var(--azul-hover), #009ac7);
+
+    box-shadow: 0 8px 25px rgba(0,0,0,0.4);
+
+}
+
+/* OVERLAY MODAL */
+.Modal_Overlay {
+
+    position: fixed;
+    top: 0;
+    left: 0;
+
+    width: 100%;
+    height: 100%;
+
+    background: rgba(0,0,0,0.45);
+
+    backdrop-filter: blur(6px);
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    z-index: 999;
+
+}
+
+/* MODAL */
+.Div_Add_Iten {
+
+    background: linear-gradient(180deg, #0b3d74, #07294d);
+
+    width: 400px;
+
+    padding: 25px;
+
+    border-radius: 15px;
+
+    box-shadow: 0 20px 50px rgba(0,0,0,0.6);
+
+    animation: aparecerModal 0.25s ease;
+
+}
+
+/* ANIMAÇÃO */
+@keyframes aparecerModal {
+
+    from {
+
+        opacity: 0;
+        transform: scale(0.9) translateY(-20px);
+
+    }
+
+    to {
+
+        opacity: 1;
+        transform: scale(1) translateY(0);
+
+    }
+
+}
+
+/* BOTÃO CADASTRAR ITEM */
+#Bnt_Cadastra_Iten {
+
+    width: 100%;
+    height: 40px;
+
+    border: none;
+    border-radius: 8px;
+
+    margin-top: 10px;
+
+    background: linear-gradient(90deg, var(--azul-claro), #00c6ff);
+
+    color: white;
+
+    font-weight: 600;
+
+    cursor: pointer;
+
+    transition: 0.25s;
+
+}
+
+#Bnt_Cadastra_Iten:hover {
+
+    transform: translateY(-2px);
+
+    background: linear-gradient(90deg, var(--azul-hover), #009ac7);
+
+}
+
+/* BOTÃO FECHAR */
+.Icone_Fechar {
+
+    float: right;
+    cursor: pointer;
+
+    width: 24px;
+
+    opacity: 0.8;
+    transition: 0.2s;
+
+}
+
+.Icone_Fechar:hover {
+
+    opacity: 1;
+    transform: scale(1.1);
+
+}
+
+/* ALINHAR BOTÕES */
+.alinhar_botoes {
+
+    display: flex;
+    gap: 10px;
+
+}
+
+/* RESPONSIVO */
+@media (max-width: 600px) {
+
+    .Container {
+
+        width: 90%;
+        padding: 20px;
+
+    }
+
+}

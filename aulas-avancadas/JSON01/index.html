@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div id="Area_Usuarios">
+
+    </div>
+    <script>
+        const Area_Usuarios = document.querySelector("#Area_Usuarios")
+
+        fetch("dados.json").then((response)=>{
+            response.json().then((dados)=>{
+                dados.usuarios.map((user)=>{
+                    Area_Usuarios.innerHTML += `<li>${user.nome}-${user.idade} anos</li>`
+                })
+            })
+        })
+    </script>
+</body>
+</html>

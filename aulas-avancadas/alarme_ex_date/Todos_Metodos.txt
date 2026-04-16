@@ -1,0 +1,71 @@
+// getDate()	Retorna o dia do mês (de 1 a 31).
+
+// getDay()	Retorna o dia da semana (de 0 a 6, onde 0 é domingo e 6 é sábado).
+
+// getFullYear()	Retorna o ano completo (ex: 2025).
+
+// getHours()	Retorna as horas (de 0 a 23).
+
+// getMilliseconds()	Retorna os milissegundos (de 0 a 999).
+
+// getMinutes()	Retorna os minutos (de 0 a 59).
+
+// getMonth()	Retorna o mês (de 0 a 11, onde 0 é janeiro e 11 é dezembro).
+
+// getSeconds()	Retorna os segundos (de 0 a 59).
+
+// getTime()	Retorna o valor numérico equivalente à data (em milissegundos desde 1º de janeiro de 1970, 00:00:00 UTC).
+
+// getTimezoneOffset()	Retorna a diferença, em minutos, entre o horário local e o horário UTC.
+
+// getUTCDate()	Retorna o dia do mês no horário UTC (de 1 a 31).
+
+// getUTCDay()	Retorna o dia da semana no horário UTC (de 0 a 6, onde 0 é domingo e 6 é sábado).
+
+// getUTCFullYear()	Retorna o ano completo no horário UTC.
+
+// getUTCHours()	Retorna as horas no horário UTC (de 0 a 23).
+
+// getUTCMilliseconds()	Retorna os milissegundos no horário UTC (de 0 a 999).
+
+// getUTCMinutes()	Retorna os minutos no horário UTC (de 0 a 59).
+
+// getUTCMonth()	Retorna o mês no horário UTC (de 0 a 11, onde 0 é janeiro e 11 é dezembro).
+
+// getUTCSeconds()	Retorna os segundos no horário UTC (de 0 a 59).
+
+
+// setDate()	Define o dia do mês (de 1 a 31).
+
+// setDay()	Nota: Não existe o método setDay(), mas existe setUTCDay(). Para setar o dia da semana, use setUTCDay() (mais abaixo).
+// setFullYear()	Define o ano completo. Pode também definir o mês e o dia como parâmetros adicionais.
+
+// setHours()	Define as horas (de 0 a 23).
+
+// setMilliseconds()	Define os milissegundos (de 0 a 999).
+
+// setMinutes()	Define os minutos (de 0 a 59).
+
+// setMonth()	Define o mês (de 0 a 11, onde 0 é janeiro e 11 é dezembro).
+
+// setSeconds()	Define os segundos (de 0 a 59).
+
+// setTime()	Define a data como o número de milissegundos desde 1º de janeiro de 1970, 00:00:00 UTC.
+
+// setUTCDate()	Define o dia do mês no horário UTC (de 1 a 31).
+
+// setUTCDay()	Define o dia da semana no horário UTC (de 0 a 6, onde 0 é domingo e 6 é sábado).
+
+// setUTCFullYear()	Define o ano completo no horário UTC.
+
+// setUTCHours()	Define as horas no horário UTC (de 0 a 23).
+
+// setUTCMilliseconds()	Define os milissegundos no horário UTC (de 0 a 999).
+
+// setUTCMinutes()	Define os minutos no horário UTC (de 0 a 59).
+
+// setUTCMonth()	Define o mês no horário UTC (de 0 a 11, onde 0 é janeiro e 11 é dezembro).
+
+// setUTCSeconds()	Define os segundos no horário UTC (de 0 a 59).
+
+// toDatestring() = retorna somente a data

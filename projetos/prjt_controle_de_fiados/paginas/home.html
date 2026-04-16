@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="PT-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>home</title>
+    <link rel="stylesheet" href="../estilos/ambiente.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+    <div id="Container">
+     <div class="Layout">
+
+    <nav class="Sidebar">
+
+        <a class="menu-item"><img src="../img/icon_dashboard.svg" alt=""></a>
+        <a class="menu-item"> Home</a>
+        <a class="menu-item">Contas</a>
+
+        <a class="menu-item">Consultar clientes</a>
+
+        <a class="menu-item" src="../paginas/criar_acesso.html">Criar acesso ADM</a>
+
+    </nav>
+
+
+    <main class="Conteudo">
+        <div class="Area_pesquisa">
+              <input type="search" placeholder="Consultar clientes por CPF..." id="I_Pesquisar">
+            <button id="Bnt_Pesquisar"><i class="fas fa-search"></i></button>
+        </div>
+
+
+        <section id="Consultar_clientes">
+         
+            <div class="Container_clientes">
+
+    <h2>CLIENTES</h2>
+
+    <div id="Lista_clientes">
+
+        <div class="cliente">
+
+            <span class="nome_cliente">Eden Carlos</span>
+
+            <div class="acoes">
+
+                <button class="btn_add">Adicionar item</button>
+
+                <button class="btn_historico">Histórico</button>
+
+                <button class="btn_deletar">Deletar</button>
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+        </section>
+
+    </main>
+
+</div>
+    </div>
+    <script src="../scripts/exibir_clientes.js"></script>
+</body>
+
+</html>

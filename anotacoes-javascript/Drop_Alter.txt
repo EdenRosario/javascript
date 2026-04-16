@@ -1,0 +1,45 @@
+Alterar tabela e apagar coisas na tabele
+
+com o drop vc pode apaga qualquer coisa, desde o banco de dados ate colunas da tabela.
+
+ex:
+
+drop table cliente  
+
+***aqui eu apago a tabela cliente.
+
+Com alter é possivel alterar coisas especificas da tabela.
+
+ex:
+
+alter table cliente modify column s_nome_cliente varchar(20) 
+
+***estou alterando o varchar da tabela
+
+Adicionando uma nova coluna a tabela:
+
+ex:
+
+alter table cliente add i_tipo_cliente int not null;
+
+
+***atraves do add, eu consigo adicionar uma nova tabela.
+
+apagando uma coluna da tabela
+
+ex:
+
+alter table cliente drop column s_nome_cliente;
+
+
+**estou alterando a tabela cliente, pagando a coluna com o nome s_nome_cliente
+
+Outro exemplo de adição de uma nova coluna a minha tabela
+
+ex:
+
+alter table cliente add column s_nome_cliente varchar(50) not null;
+
+
+
+

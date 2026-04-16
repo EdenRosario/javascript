@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="PT-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Historico</title>
+    <link rel="stylesheet" href="../estilos/historico.css">
+</head>
+
+<body>
+    <main id="Container">
+        <table class="tabela">
+            <thead>
+                <tr class="Cliente">
+                    <th id="Nome_Cliente" colspan="5"> Cliente</th>
+                </tr>
+                <tr class="Cabecalho">
+                    <th>Iten</th>
+                    <th>Valor</th>
+                    <th>Quantidade</th>
+                    <th>soma</th>
+                    <th>Data da Compra</th>
+                </tr>
+                
+            </thead>
+
+            <tbody id="TbodyCompras">
+            
+            </tbody>
+            <tr id="Tr_Resp">
+                <td class="valor_total">Valor total</td>
+                <td colspan="4" id="Valor_Total" class="valor_total"> </td>
+            </tr>
+        </table>
+        <button id="BtnPagar">Pagar</button>
+    </main>
+    <script src="../scripts/manipular_tabela.js"></script>
+</body>
+
+</html>

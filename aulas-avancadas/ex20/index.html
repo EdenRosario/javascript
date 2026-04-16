@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Página de Login</title>
+    <link rel="stylesheet" href="styles.css">
+
+</head>
+<body>
+    <div class="login-container" id="container" >
+        <h2>Login</h2>
+        <form action="logica.js" method="POST" autocomplete="on">
+            <div class="input-group">
+                <label for="username">Usuário</label>
+                <input type="text" id="usuario" name="username" placeholder="Digite seu nome de usuário"  minlength="10" maxlength="15" size="17" required>
+            </div>
+            <div class="input-group">
+                <label for="password">Senha</label>
+                <input type="password" id="password" name="password" placeholder="Digite sua senha"  minlength="6"   maxlength="10" required >
+            </div>
+            <div class="input-group">
+                <button type="submit">Login</button>
+            </div>
+            <div class="extra-links">
+                <a href="#" >Esqueceu a senha?</a>
+                <a href="#">Criar uma conta</a>
+            </div>
+        </form>
+    </div>
+    <script src="logica.js"></script>
+</body>
+</html>

@@ -1,0 +1,20 @@
+comandos para criar um banco de dados e tabelas dentro do banco de dados:
+
+create table cliente(
+i_cliente_cliente int primary key not null auto_increment, 
+
+
+
+s_nome_cliente varchar(50) not null,                  esta vindo uma string com o nome
+
+s_cpf_cliente varchar(11) not null,                   esta vindo uma string com o cpf 
+
+d_nasc_cliente datetime                    esta vindo um data time com a data de nascimento e não é obrigatorio adicionar a este campo pos não um NOT NULL
+
+);
+
+
+Importante!!!
+
+a nomenclatura I_CLIENTE_CLIENTE facilita entender que tipo de dado esta sendo passsado, essa por exemplo esta passando o ID primario e esta vindo da tabela cliente e isso facilita muioto
+
