@@ -1,0 +1,30 @@
+*{
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0px;
+    padding: 0px;
+}
+#conteudo > h2{
+    margin-bottom: 20px;
+}
+#conteudo{
+
+    background-color: rebeccapurple;
+    margin-top: 20px;
+    padding: 20px;
+    text-align: center;
+    width: 600px;
+    margin-left: 300px;
+    margin-top: 100px;
+    height: 150px;
+
+}
+#res{
+    margin-top: ;
+    margin: auto;
+    background-color: black;
+    height: 250px;
+    width: 500px;
+}
+.nav{
+    
+}
